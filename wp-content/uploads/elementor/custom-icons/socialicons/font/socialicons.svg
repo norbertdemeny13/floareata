@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg">
+<metadata>Copyright (C) 2022 by original authors @ fontello.com</metadata>
+<defs>
+<font id="socialicons" horiz-adv-x="1000" >
+<font-face font-family="socialicons" font-weight="400" font-stretch="normal" units-per-em="1000" ascent="850" descent="-150" />
+<missing-glyph horiz-adv-x="1000" />
+<glyph glyph-name="youtube_icon" unicode="&#xe800;" d="M938 850h-625c-188 0-313-125-313-312v-375c0-188 125-313 313-313h625c187 0 312 125 312 313v375c0 187-125 312-312 312z m-196-562l-154-92c-63-38-113-8-113 62v184c0 75 50 100 113 62l154-91c62-34 62-92 0-125z" horiz-adv-x="1250" />
+
+<glyph glyph-name="facebook_icon" unicode="&#xe801;" d="M708 850h-416c-184 0-292-108-292-292v-416c0-184 108-292 292-292h116c30 0 50 25 50 50l-4 283c0 13-12 25-25 25l-58 0c-8 0-17 9-17 17l0 96c0 8 9 17 17 17l58 0c13 0 25 12 25 25l-4 137c0 83 63 150 146 154l133 0c9 0 17-8 17-16l0-121c0-9-8-17-17-17l-121 0c-8 0-16-8-16-17l0-120c0-13 12-25 25-25l108 0c8 0 17-9 17-17l-17-96c0-8-8-12-12-12l-88 0c-12 0-25-13-25-25v-288c0-29 21-50 50-50h58c184 0 292 108 292 292v416c0 184-108 292-292 292z" horiz-adv-x="1000" />
+
+<glyph glyph-name="instagram_icon" unicode="&#xe802;" d="M708 850h-416c-184 0-292-108-292-292v-416c0-184 108-292 292-292h416c184 0 292 108 292 292v416c0 184-108 292-292 292z m-208-696c-108 0-196 88-196 196s88 196 196 196 196-88 196-196-88-196-196-196z m296 450c0-4-4-8-8-12-5-4-13-9-17-13-4-4-13-4-21-4-12 0-25 4-37 13-5 8-5 12-9 16-4 4-4 13-4 21 0 8 0 13 4 21 4 4 4 8 13 17 12 12 29 16 46 12 4 0 8 0 8-4 4 0 4-4 8-4 4 0 4-4 9-4 4-5 8-9 12-17 4-4 4-13 4-21-4-8-4-12-8-21z" horiz-adv-x="1000" />
+</font>
+</defs>
+</svg>
